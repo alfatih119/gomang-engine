@@ -1,5 +1,5 @@
 <OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
   <ShortName>Gomang-search</ShortName>
   <Description>Mesin pencari Gomang</Description>
-  <InputEncoding>UTF-8</InputEncoding>"https://github.com/alfatih119/gomang-engine.git/?q={searchTerms}"/>
+  <InputEncoding>UTF-8</InputEncoding>"https://alfatih119.github.io/gomang-engine/?q={searchTerms}"/>
 </OpenSearchDescription>
